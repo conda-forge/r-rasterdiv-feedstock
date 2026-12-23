@@ -3,7 +3,7 @@
 
 package:
   name: r-rasterdiv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a48766137e4f3975ed9b56096aab83afd58fcef398b7ebb223e53df7f2fc2f50
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
